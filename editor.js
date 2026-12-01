@@ -163,7 +163,7 @@ body.ps-edit #psEditBar{display:flex}
     if(srcText.includes('\r\n'))out=out.replace(/\r?\n/g,'\r\n');   // dosyanın satır sonlarını koru
     for(const [k,v] of Object.entries(draft.fill)){
       const esc=v.replace(/\\/g,'\\\\').replace(/'/g,"\\'");
-      out=out.replace(new RegExp(`(\\n\\s*${k}:\\s*)'(?:[^'\\\\\\n]|\\\\.)*'`),`$1'${esc}'`);}
+      out=out.replace(new RegExp(`(\\n\\s*${k}:\\s*)'(?:[^'\\\\\\n]|\\\\.)*'`),(m,pre)=>`${pre}'${esc}'`);}   // işlevle: değerdeki $ işaretleri özel sayılmaz
     return out;}
   function download(){if(!dirty()){say('DEĞİŞİKLİK YOK');return;}
     const blob=new Blob([build()],{type:'text/html;charset=utf-8'}),a=document.createElement('a');

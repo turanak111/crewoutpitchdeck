@@ -316,23 +316,15 @@ table.time{width:100%;border-collapse:collapse}
 .s-biz .calc p.small{margin-top:16px;font-size:20px}
 
 /* ---------- 18 TALEP ---------- */
-.s-ask .runway{position:absolute;right:100px;top:300px;width:330px;padding:18px 22px;border:1px solid var(--line);font-size:24px;line-height:1.25;color:#cfc2a4}
-.s-ask .runway b{display:block;font:600 13px var(--ui);letter-spacing:.22em;color:var(--brass);text-transform:uppercase;margin-bottom:8px}
-.s-ask .runway span.v{display:block;font:400 44px/1.05 var(--head);color:var(--ink)}
-.s-ask .deal{margin-top:30px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:30px;width:1000px}
-.s-ask .deal .parch{text-align:center;padding:20px}
-.s-ask .deal .parch b{display:block;font:400 96px/1 var(--head)}
-.s-ask .deal .parch .cap{display:block;margin-top:8px;font:600 14px var(--ui);letter-spacing:.24em;text-transform:uppercase;color:#6b5236}
-.s-ask .deal .x{font:400 60px/1 var(--head);color:var(--brass)}
-.s-ask .lower{position:absolute;left:100px;right:100px;top:450px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
-.s-ask .lower .k{font:600 14px var(--ui);letter-spacing:.24em;color:var(--brass);text-transform:uppercase;margin-bottom:10px}
-.s-ask .budget{display:grid;grid-template-columns:1fr 1fr;gap:6px 26px}
-.s-ask .budget div{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:24px;color:#cfc2a4}
+.s-ask .lower{position:absolute;left:100px;right:100px;top:290px;display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.s-ask .lower .k{font:600 16px var(--ui);letter-spacing:.24em;color:var(--brass);text-transform:uppercase;margin-bottom:18px}
+.s-ask .budget{display:grid;grid-template-columns:1fr;gap:4px}
+.s-ask .budget div{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:14px 0;border-bottom:1px solid var(--line);font-size:30px;color:#cfc2a4}
 .s-ask .budget div span:last-child{color:var(--ink);font-variant-numeric:tabular-nums}
-.s-ask .budget .fill{min-width:90px}
-.s-ask .need{display:grid;gap:8px}
-.s-ask .need div{font-size:24px;line-height:1.2;color:#cfc2a4;padding-left:26px;position:relative}
-.s-ask .need div::before{content:"";position:absolute;left:2px;top:10px;width:10px;height:10px;transform:rotate(45deg);background:var(--brass)}
+.s-ask .budget .fill{min-width:90px;text-align:right}
+.s-ask .need{display:grid;gap:26px}
+.s-ask .need div{font-size:30px;line-height:1.25;color:#cfc2a4;padding-left:32px;position:relative}
+.s-ask .need div::before{content:"";position:absolute;left:2px;top:14px;width:12px;height:12px;transform:rotate(45deg);background:var(--brass)}
 .s-ask .need b{color:var(--ink);font-weight:600}
 .s-ask .give{position:absolute;left:100px;right:100px;bottom:92px;font-size:25px;color:#cfc2a4}
 .s-ask .give b{font:600 14px var(--ui);letter-spacing:.24em;color:var(--brass);margin-right:16px}
@@ -662,7 +654,7 @@ table.time{width:100%;border-collapse:collapse}
   <div class="label">15 <i>/</i> Ekip içi yol haritası</div>
   <h2>Demodan <em>Steam’e</em></h2>
   <div class="track">
-    <div class="ph" style="--cc:var(--c-red)"><div class="dot"></div><div class="when" data-k="HEDEF" data-fill-row=""><span data-fill="faz1" data-label="TARİH"></span></div><h3>Demo cilası</h3><p>Fragman, demo cilası; hazır Steam sayfasında wishlist toplama.</p></div>
+    <div class="ph" style="--cc:var(--c-red)"><div class="dot"></div><div class="when" data-k="HEDEF" data-fill-row=""><span data-fill="faz1" data-label="TARİH"></span></div><h3>Demo cilası</h3><p>Yapay zeka içeriklerinin kaldırılıp profesyonel görsel, modellerin eklenmesi, fragman, demo cilası; hazır Steam sayfasında wishlist toplama.</p></div>
     <div class="ph" style="--cc:var(--c-blue)"><div class="dot"></div><div class="when" data-k="HEDEF" data-fill-row=""><span data-fill="faz2" data-label="TARİH"></span></div><h3>Next Fest demosu</h3><p>Steam Next Fest’te oynanabilir demo ve wishlist kampanyası.</p></div>
     <div class="ph" style="--cc:var(--c-green)"><div class="dot"></div><div class="when" data-k="HEDEF" data-fill-row=""><span data-fill="faz3" data-label="TARİH"></span></div><h3>Çıkış</h3><p>Erken erişim ya da tam sürüm: yeni bölgeler, kayıt sistemi, ilerleyiş.</p></div>
     <div class="ph" style="--cc:var(--c-orange)"><div class="dot"></div><div class="when" data-k="HEDEF" data-fill-row=""><span data-fill="faz4" data-label="TARİH"></span></div><h3>Sonrası</h3><p>Yeni adalar, yeni boss’lar ve yeni deniz olayları.</p></div>
@@ -672,7 +664,7 @@ table.time{width:100%;border-collapse:collapse}
 </section>
 
 <!-- ============ 16 · EKİP VE ZAMAN ============ -->
-<section class="slide s-time" data-title="Ekip ve zaman" data-note="Projeye ne kadar zaman ayırabildiğimizi açıkça söyleyelim. Her birimizin haftada kaç saat ayırdığı ve tam ya da yarı zamanlı mı çalıştığı tabloda. Bugünkü toplam kapasitemiz burada; yatırımla birlikte kaç kişinin tam zamanlı geçeceğini de söyle. Yatırım doğrudan zamana dönüşüyor: ekip tam zamanlı çalıştığında yol haritasındaki tarihler bu kapasiteye göre hesaplandı.">
+<section class="slide s-time" data-title="Ekip ve zaman" data-note="Projeye ne kadar zaman ayırabildiğimizi açıkça söyleyelim. Her birimizin haftada kaç saat ayırdığı ve tam ya da yarı zamanlı mı çalıştığı tabloda. Bugünkü toplam kapasitemiz burada. Ekip bu düzenle devam ediyor; yol haritasındaki tarihler bu kapasiteye göre planlandı.">
   <div class="label">16 <i>/</i> Ekip ve zaman</div>
   <h2>Projeye <em>ayırdığımız zaman</em></h2>
   <div class="cols">
@@ -687,8 +679,7 @@ table.time{width:100%;border-collapse:collapse}
     </table>
     <div class="side">
       <div class="parch"><b data-fill-row=""><span data-fill="t_toplam" data-label="TOPLAM"></span></b><span class="cap">Bugünkü ekip kapasitesi · saat / hafta</span></div>
-      <div class="parch"><b data-fill-row=""><span data-fill="t_yatirimla" data-label="KİŞİ"></span></b><span class="cap">Yatırımla tam zamanlı geçecek kişi</span></div>
-      <p><b>Yatırım zamana dönüşür:</b> bütçe ekibin projeye tam zamanlı odaklanmasını sağlar; yol haritasındaki tarihler bu kapasiteye göre planlandı.</p>
+      <p><b>Planımız bu tempoya göre:</b> ekip bugünkü düzeniyle devam ediyor; yol haritasındaki tarihler bu kapasiteye göre planlandı.</p>
     </div>
   </div>
   <div class="bar"><span><span class="crew"><i></i><i></i><i></i><i></i></span>Seyir defteri · <b lang="en">Crew Out</b></span><span>Solark Studio</span></div>
@@ -718,15 +709,9 @@ table.time{width:100%;border-collapse:collapse}
 </section>
 
 <!-- ============ 18 · TALEP ============ -->
-<section class="slide s-ask" data-title="Yatırım ve publisher ihtiyacı" data-note="Yatırım ve publisher ihtiyacımız. Talebimiz: oyunun satış gelirinin yüzde ellisi karşılığında 30 bin dolar geliştirme bütçesi. Bütçenin nereye gideceğini ve kaç ay yeteceğini burada söyle. Bir ortaktan iki şey istiyoruz: geliştirme bütçesi ve yayın tarafı, yani pazarlama ve topluluk, hazır Steam sayfamız için wishlist kampanyası, çok oyunculu QA ve lokalizasyon. Biz oynanabilir bir demo, net bir yol haritası ve hızlı üreten bir ekip getiriyoruz.">
+<section class="slide s-ask" data-title="Yatırım ve publisher ihtiyacı" data-note="Yatırım ve publisher ihtiyacımız. Tutarı ve modeli sizin teklifinizle birlikte konuşmak isteriz. Bütçenin nereye gideceği burada. Bir ortaktan iki şey istiyoruz: geliştirme bütçesi ve yayın tarafı, yani pazarlama ve topluluk, hazır Steam sayfamız için wishlist kampanyası, çok oyunculu QA ve lokalizasyon. Biz oynanabilir bir demo, net bir yol haritası ve hızlı üreten bir ekip getiriyoruz.">
   <div class="label">18 <i>/</i> Talep</div>
   <h2>Yatırım ve <em>publisher ihtiyacı</em></h2>
-  <div class="runway" data-fill-row=""><b>Bütçe ne kadar yeter</b><span class="v"><span data-fill="runway" data-label="AY"></span></span>tam zamanlı geliştirme</div>
-  <div class="deal">
-    <div class="parch"><b data-fill-row=""><span data-fill="butce" data-label="BÜTÇE"></span></b><span class="cap">Geliştirme bütçesi</span></div>
-    <div class="x">↔</div>
-    <div class="parch"><b data-fill-row=""><span data-fill="pay" data-label="PAY"></span></b><span class="cap">Satış geliri payı</span></div>
-  </div>
   <div class="lower">
     <div><div class="k">Bütçe nereye gider</div>
       <div class="budget">
@@ -743,7 +728,7 @@ table.time{width:100%;border-collapse:collapse}
         <div><b>Pazarlama ve topluluk:</b> fragman, yayıncı ağı, sosyal medya.</div>
         <div><b>Steam yayını:</b> hazır sayfamız için wishlist kampanyası, Next Fest, lansman.</div>
         <div><b>QA:</b> çok oyunculu ve ağ testleri, farklı donanımlar.</div>
-        <div><b>Lokalizasyon:</b> 12 dilin kontrolü ve yeni diller.</div>
+        <div><b>Sanat ve asset:</b> oyunun model ve animasyonlarının daha iyi hale getirilmesi.</div>
       </div>
     </div>
   </div>
@@ -753,11 +738,11 @@ table.time{width:100%;border-collapse:collapse}
 </section>
 
 <!-- ============ 19 · DIGIAGE ============ -->
-<section class="slide s-digi" data-title="DIGIAGE'den beklentilerimiz" data-note="12 Kasım'daki görüşmenin ardından DIGIAGE'den beklentilerimizi netleştirdik. Birincisi pre-seed yatırım: 30 bin dolar geliştirme bütçesi. İkincisi publisher bağlantısı: DIGIAGE'in yayıncı ve stratejik ortak ağıyla Steam yayını için doğru ortağı bulmak. Üçüncüsü mentorluk: iş geliştirme, pazarlama, wishlist ve Steam lansmanı. Dördüncüsü görünürlük: DIGIAGE etkinliklerinde ve Global Indie Game Summit gibi buluşmalarda oyunu yatırımcı ve yayıncılara göstermek. Beşincisi şirketleşme ve sözleşme süreçlerinde destek. Altıncısı test: daha geniş bir oyuncu kitlesiyle çok oyunculu testler. ">
+<section class="slide s-digi" data-title="DIGIAGE'den beklentilerimiz" data-note="12 Kasım'daki görüşmenin ardından DIGIAGE'den beklentilerimizi netleştirdik. Birincisi pre-seed yatırım; tutarı ve modeli sizin teklifinizle konuşmak isteriz. İkincisi publisher bağlantısı: DIGIAGE'in yayıncı ve stratejik ortak ağıyla Steam yayını için doğru ortağı bulmak. Üçüncüsü mentorluk: iş geliştirme, pazarlama, wishlist ve Steam lansmanı. Dördüncüsü görünürlük: DIGIAGE etkinliklerinde ve Global Indie Game Summit gibi buluşmalarda oyunu yatırımcı ve yayıncılara göstermek. Beşincisi şirketleşme ve sözleşme süreçlerinde destek. Altıncısı test: daha geniş bir oyuncu kitlesiyle çok oyunculu testler. ">
   <div class="label">19 <i>/</i> DIGIAGE</div>
   <h2>DIGIAGE’den <em>beklentilerimiz</em></h2>
   <div class="cards grid">
-    <div class="card cr"><div class="k">Yatırım</div><h3>Pre-seed yatırım</h3><p>Ekibin tam zamanlı çalışabilmesi için geliştirme bütçesi.</p></div>
+    <div class="card cr"><div class="k">Yatırım</div><h3>Pre-seed yatırım</h3><p>Geliştirme ve sanat bütçesi; tutar ve model sizin teklifinizle.</p></div>
     <div class="card cb"><div class="k">Publisher</div><h3>Yayıncı bağlantısı</h3><p>DIGIAGE’in yayıncı ve stratejik ortak ağıyla doğru Steam ortağı.</p></div>
     <div class="card cg"><div class="k">Mentorluk</div><h3>İş ve pazarlama</h3><p>İş geliştirme, pazarlama, wishlist ve lansman planı.</p></div>
     <div class="card co"><div class="k">Görünürlük</div><h3>Etkinlik ve vitrin</h3><p>DIGIAGE etkinliklerinde oyunu yatırımcı ve yayıncılara göstermek.</p></div>
@@ -777,7 +762,6 @@ table.time{width:100%;border-collapse:collapse}
     <div class="contact">
       <div data-fill-row=""><b>İLETİŞİM</b><span data-fill="iletisim" data-label="E-POSTA / İLETİŞİM"></span></div>
       <div data-fill-row=""><b>STEAM SAYFASI</b><span data-fill="steam" data-label="STEAM BAĞLANTISI"></span></div>
-      <div data-fill-row=""><b>OYNANABİLİR BUILD</b><span data-fill="build" data-label="BUILD BAĞLANTISI"></span></div>
     </div>
   </div>
   <div class="foot"><span>Solark Studio · Crew Out</span><span class="num"></span></div>
@@ -799,21 +783,18 @@ const FILL={
   video:'',            // oynanış videosu, örn. 'media/crewout_trailer.mp4'
   platform:'PC · Steam',
   model:'Premium · tek seferlik satın alma',
-  fiyat:'',            // örn. '… $'
-  cikis:'',            // örn. 'Steam Next Fest · …'
-  wishlist:'',         // örn. '… bin'
-  ilkhafta:'',         // örn. '… – … satış'
-  faz1:'', faz2:'', faz3:'', faz4:'',   // yol haritası tarihleri
+  fiyat:'TR 4.99$ / Global 9.99$',            // örn. '… $'
+  cikis:'01.04.2027',            // örn. 'Steam Next Fest · …'
+  wishlist:'80000 + Wishlist',         // örn. '… bin'
+  ilkhafta:'15000 Kopya satışı',         // örn. '… – … satış'
+  faz1:'01.01.2027', faz2:'', faz3:'', faz4:'',   // yol haritası tarihleri
   soner_soyad:'', soner_rol:'', soner_foto:'',
-  t_sefa_saat:'', t_sefa_sekil:'', t_mahmut_saat:'', t_mahmut_sekil:'',
-  t_turan_saat:'', t_turan_sekil:'', t_soner_saat:'', t_soner_sekil:'',   // haftalık saat, 'Tam zamanlı' / 'Yarı zamanlı'
-  t_toplam:'', t_yatirimla:'',   // toplam saat/hafta; yatırımla tam zamanlı geçecek kişi sayısı
-  runway:'',           // bütçe kaç ay yeter, örn. '… ay'
-  butce:'30.000 $',
-  pay:'%50',
-  b_ekip:'', b_sanat:'', b_ses:'', b_qa:'', b_lok:'', b_pazar:'',   // bütçe dağılımı, örn. '%40'
+  t_sefa_saat:'4-6 Saat günlük / 28-42 saat haftalık', t_sefa_sekil:'', t_mahmut_saat:'', t_mahmut_sekil:'',
+  t_turan_saat:'4-6 Saat günlük / 28-42 saat haftalık', t_turan_sekil:'', t_soner_saat:'', t_soner_sekil:'',   // haftalık saat, 'Tam zamanlı' / 'Yarı zamanlı'
+  t_toplam:'',         // toplam saat/hafta
+  b_ekip:'%40', b_sanat:'', b_ses:'', b_qa:'', b_lok:'', b_pazar:'',   // bütçe dağılımı, örn. '%40'
   iletisim:'solarkstudio@gmail.com',
-  steam:'',            // Steam sayfası bağlantısı, örn. 'https://store.steampowered.com/app/…'
+  steam:'https://store.steampowered.com/app/5408940/Crew_Out/',            // Steam sayfası bağlantısı, örn. 'https://store.steampowered.com/app/…'
   build:''             // oynanabilir build bağlantısı
 };
 
