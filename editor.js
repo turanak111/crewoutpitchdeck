@@ -194,10 +194,20 @@ body.ps-edit #psEditBar{display:flex}
     if(editing&&e.isTrusted&&!ui(e.target))e.stopImmediatePropagation();},true));
 
   /* açılışta bu tarayıcıdaki taslağı geri yükle */
-  (async()=>{let d=null;try{d=JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){}
-    if(!d)return;if(!await load())return;
-    if(d.hash!==hash){try{localStorage.setItem(KEY+':eski',JSON.stringify(d));localStorage.removeItem(KEY);}catch(e){}
-      say('SAYFA GÜNCELLENMİŞ · ESKİ TASLAK KALDIRILDI');return;}
-    draft=Object.assign({items:{},notes:{},fill:{}},d);applyDraft();
-    if(dirty())say('BU TARAYICIDA KAYDEDİLMEMİŞ DÜZENLEMELER VAR · ✎ DÜZENLE → KAYDET');})();
+  /* Sayfa yeni sürümle güncellendiyse yazı düzenlemeleri (sıra numarasına bağlı) bırakılır, ama
+     doldurulan alanlar adlarıyla taşınır: sayfada hâlâ boş olan her alana taslaktaki değer geri konur. */
+  (async()=>{let d=null,old=null;try{d=JSON.parse(localStorage.getItem(KEY)||'null');old=JSON.parse(localStorage.getItem(KEY+':eski')||'null');}catch(e){}
+    if(!d&&!old)return;if(!await load())return;
+    let updated=false;
+    if(d&&d.hash!==hash){try{localStorage.setItem(KEY+':eski',JSON.stringify(d));localStorage.removeItem(KEY);}catch(e){}old=d;d=null;updated=true;}
+    const pageFill=(typeof FILL==='object'&&FILL)||{},kept={};
+    for(const [k,v] of Object.entries((old&&old.fill)||{}))if(v&&!String(pageFill[k]||'').trim())kept[k]=v;
+    draft=Object.assign({items:{},notes:{},fill:{}},d||{});
+    draft.fill=Object.assign({},kept,draft.fill);draft.hash=hash;
+    const carried=Object.keys(kept).some(k=>!(d&&d.fill&&d.fill[k]));
+    if(carried)save();
+    applyDraft();
+    if(carried)say('SAYFA GÜNCELLENMİŞ · DOLDURDUĞUNUZ ALANLAR KORUNDU · ✎ DÜZENLE → KAYDET');
+    else if(updated)say('SAYFA GÜNCELLENMİŞ · ESKİ TASLAK KALDIRILDI');
+    else if(dirty())say('BU TARAYICIDA KAYDEDİLMEMİŞ DÜZENLEMELER VAR · ✎ DÜZENLE → KAYDET');})();
 })();
