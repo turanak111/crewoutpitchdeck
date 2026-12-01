@@ -294,7 +294,7 @@ table.time{width:100%;border-collapse:collapse}
 .s-time .side{display:grid;gap:22px;align-content:start}
 .s-time .side .parch b{display:block;font:400 54px/1 var(--head)}
 .s-time .side .parch span.cap{display:block;margin-top:6px;font:600 13px var(--ui);letter-spacing:.22em;color:#6b5236;text-transform:uppercase}
-.s-time .side .parch .fill{font-size:15px}
+.s-time .side .parch .fill:not(.done){font-size:15px}
 .s-time .side p{font-size:24px;line-height:1.28;color:#cfc2a4}
 .s-time .side p b{color:var(--ink);font-weight:600}
 
@@ -791,7 +791,7 @@ const FILL={
   soner_soyad:'', soner_rol:'', soner_foto:'',
   t_sefa_saat:'4-6 Saat günlük / 28-42 saat haftalık', t_sefa_sekil:'', t_mahmut_saat:'', t_mahmut_sekil:'',
   t_turan_saat:'4-6 Saat günlük / 28-42 saat haftalık', t_turan_sekil:'', t_soner_saat:'', t_soner_sekil:'',   // haftalık saat, 'Tam zamanlı' / 'Yarı zamanlı'
-  t_toplam:'',         // toplam saat/hafta
+  t_toplam:'Haftada 150 / 180 saat',         // toplam saat/hafta
   b_ekip:'%40', b_sanat:'', b_ses:'', b_qa:'', b_lok:'', b_pazar:'',   // bütçe dağılımı, örn. '%40'
   iletisim:'solarkstudio@gmail.com',
   steam:'https://store.steampowered.com/app/5408940/Crew_Out/',            // Steam sayfası bağlantısı, örn. 'https://store.steampowered.com/app/…'
