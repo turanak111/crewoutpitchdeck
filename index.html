@@ -147,16 +147,20 @@ body.sunum .slide .fill:not(.done){visibility:hidden}
 .s-world .facts li{list-style:none;padding-left:26px;position:relative}
 .s-world .facts li::before{content:"";position:absolute;left:2px;top:12px;width:10px;height:10px;transform:rotate(45deg);background:var(--brass)}
 
-/* ---------- 04 VİDEO ---------- */
-.s-video .left{position:absolute;left:100px;top:132px;width:360px}
-.s-video .player{position:absolute;right:100px;top:150px;width:1000px;height:562px;cursor:pointer}
-.s-video .player::before{content:"";position:absolute;inset:0;background:rgba(10,8,7,.4);transition:background .25s;z-index:1}
-.s-video .player:hover::before{background:rgba(10,8,7,.2)}
-.s-video .play{position:absolute;left:50%;top:50%;width:124px;height:124px;margin:-62px 0 0 -62px;border-radius:50%;z-index:2;
+/* ---------- 04 ŞU ANA KADAR ---------- */
+.s-done .steps{list-style:none;margin-top:30px;width:660px;display:grid;gap:18px}
+.s-done .steps li{padding:12px 0 12px 22px;border-left:5px solid var(--cc)}
+.s-done .steps b{display:block;font:400 36px/1.05 var(--head);color:var(--ink)}
+.s-done .steps span{display:block;margin-top:4px;font-size:24px;line-height:1.25;color:#cfc2a4}
+.s-done .stats{position:absolute;left:100px;bottom:92px;width:660px}
+.s-done .stat b{font-size:40px}
+.s-done .album{position:absolute;right:80px;top:225px;width:740px;height:600px}
+.s-done .phone{position:absolute;top:30px;width:248px;height:537px;border:6px solid var(--parch);border-radius:22px;overflow:hidden;background:#000;box-shadow:0 22px 44px rgba(0,0,0,.6)}
+.s-done .phone img{display:block;width:100%;height:100%;object-fit:cover}
+.s-done .p1{left:0;transform:rotate(-6deg);top:40px}
+.s-done .p2{left:240px;z-index:2;top:0}
+.s-done .p3{left:480px;transform:rotate(6deg);top:40px}
   background:rgba(212,168,84,.92);box-shadow:0 0 0 10px rgba(212,168,84,.25),0 18px 40px rgba(0,0,0,.5)}
-.s-video .play::after{content:"";position:absolute;left:50px;top:38px;border-left:38px solid var(--ink-d);border-top:24px solid transparent;border-bottom:24px solid transparent}
-.s-video .hint{position:absolute;left:24px;top:20px;z-index:2;font:600 14px var(--ui);letter-spacing:.2em;color:var(--parch)}
-.s-video .live{margin-top:34px}
 
 /* ---------- 05 BİR SEFER ---------- */
 .s-loop .route{position:absolute;left:100px;right:100px;top:270px;height:460px}
@@ -427,21 +431,28 @@ table.time{width:100%;border-collapse:collapse}
   <div class="foot"><span>Dünya ve mürettebat</span><span class="num"></span></div>
 </section>
 
-<!-- ============ 04 · VİDEO ============ -->
-<section class="slide s-video" data-title="Oynanış videosu" data-note="Şimdi oyundan kısa bir bölüm izleyelim. Videoya tıkla ya da V'ye bas: tam ekran açılır. Esc kapatır; sonra ileri. Video yoksa bu slaytı geç: oyunu sunumun sonunda canlı oynayacağız.">
-  <div class="left">
-    <div class="label">04 <i>/</i> Oynanış</div>
-    <h2>Denizde <em>bir dakika</em></h2>
-    <p class="small live">Sunumdan sonra oyunu sizin önünüzde canlı oynuyoruz.</p>
+<!-- ============ 04 · ŞU ANA KADAR ============ -->
+<section class="slide s-done" data-title="Şu ana kadar yaptıklarımız" data-note="Şu ana kadar neler yaptık. Bir game jam'e katıldık. Oyunu geliştirirken içeriğini Instagram ve TikTok'ta mizahi kısa videolar olarak paylaştık: bir videomuz 177 bin, bir diğeri 106 bin görüntülemeye ulaştı, ilk videoda 11 bin 300 beğeni var. Steam sayfamızı açtık ve Steam kapsüllerimizi çizdirdik. Oynanabilir demoyu da bitirmek üzereyiz.">
+  <div class="label">04 <i>/</i> Şu ana kadar</div>
+  <h2>Şu ana kadar <em>yaptıklarımız</em></h2>
+  <ol class="steps">
+    <li style="--cc:var(--c-red)"><b>Deep Jam’e katıldık</b><span>Ekip olarak game jam’de birlikte ürettik.</span></li>
+    <li style="--cc:var(--c-blue)"><b>Sosyal medyada izlenme topladık</b><span>Oyun içeriğini Instagram ve TikTok’ta mizahi kısa videolarla paylaştık.</span></li>
+    <li style="--cc:var(--c-green)"><b>Steam sayfasını açtık</b><span>Mağaza sayfası yayında, Steam kapsüllerimizi çizdirdik.</span></li>
+    <li style="--cc:var(--c-orange)"><b>Oynanabilir demo bitmek üzere</b><span>Ana görev zinciri baştan sona oynanıyor.</span></li>
+  </ol>
+  <div class="stats">
+    <div class="stat"><b>177 bin</b><span>Tek videoda görüntüleme</span></div>
+    <div class="stat"><b>11,3 bin</b><span>Tek videoda beğeni</span></div>
+    <div class="stat"><b>603</b><span>Instagram takipçi</span></div>
   </div>
-  <figure class="shot player" data-video="" data-poster="media/toplar.jpg">
-    <img src="media/toplar.jpg" alt="Gemi toplarının başında mürettebat">
-    <div class="play"></div>
-    <div class="hint" data-fill-row=""><span data-fill="video" data-label="VİDEO DOSYASI · media/…mp4"></span></div>
-    <figcaption>Oynanış <small>tıkla · tam ekran</small></figcaption>
-  </figure>
+  <div class="album">
+    <figure class="phone p1"><img src="media/sosyal_profil.jpg" alt="Solark Studio Instagram profili"></figure>
+    <figure class="phone p2"><img src="media/sosyal_reel1.jpg" alt="Topla top fırlatmak videosu, 177 bin görüntüleme"></figure>
+    <figure class="phone p3"><img src="media/sosyal_reel2.jpg" alt="Gemi bugları videosu, 106 bin görüntüleme"></figure>
+  </div>
   <div class="bar"><span><span class="crew"><i></i><i></i><i></i><i></i></span>Seyir defteri · <b lang="en">Crew Out</b></span><span>Solark Studio</span></div>
-  <div class="foot"><span>Oynanış videosu</span><span class="num"></span></div>
+  <div class="foot"><span>Şu ana kadar yaptıklarımız</span><span class="num"></span></div>
 </section>
 
 <!-- ============ 05 · BİR SEFER ============ -->
