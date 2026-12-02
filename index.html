@@ -361,6 +361,11 @@ table.time{width:100%;border-collapse:collapse}
   .slide{position:relative;opacity:1;visibility:visible;transform:none;height:900px;page-break-after:always;overflow:hidden}
   #progress,#toast,#theater,#rotate{display:none!important}
   [data-fill-row].empty{display:none!important}
+  .slide .fill:not(.done){visibility:hidden}
+  .ps-edit-btn,#psEditBar,#psNote,#psSaved,#psEdToast{display:none!important}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #stage::after{display:none}
+  .slide:last-of-type{page-break-after:auto;break-after:auto}
   @page{size:1600px 900px;margin:0}
 }
 </style>
@@ -797,12 +802,12 @@ const FILL={
   cikis:'01.04.2027',            // örn. 'Steam Next Fest · …'
   wishlist:'80000 + Wishlist',         // örn. '… bin'
   ilkhafta:'15000 Kopya satışı',         // örn. '… – … satış'
-  faz1:'01.01.2027', faz2:'', faz3:'', faz4:'',   // yol haritası tarihleri
-  soner_soyad:'', soner_rol:'', soner_foto:'',
-  t_sefa_saat:'4-6 Saat günlük / 28-42 saat haftalık', t_sefa_sekil:'', t_mahmut_saat:'', t_mahmut_sekil:'',
-  t_turan_saat:'4-6 Saat günlük / 28-42 saat haftalık', t_turan_sekil:'', t_soner_saat:'', t_soner_sekil:'',   // haftalık saat, 'Tam zamanlı' / 'Yarı zamanlı'
+  faz1:'01.01.2027', faz2:'01.02.2027', faz3:'01.04.2027', faz4:'///',   // yol haritası tarihleri
+  soner_soyad:'', soner_rol:'GAME DEVELOPER', soner_foto:'',
+  t_sefa_saat:'4-6 Saat günlük / 28-42 saat haftalık', t_sefa_sekil:'YARI', t_mahmut_saat:'10 Saat günlük / 60 saat haftalık', t_mahmut_sekil:'TAM',
+  t_turan_saat:'4-6 Saat günlük / 28-42 saat haftalık', t_turan_sekil:'YARI', t_soner_saat:'4-6 Saat günlük / 28-42 saat haftalık', t_soner_sekil:'YARI',   // haftalık saat, 'Tam zamanlı' / 'Yarı zamanlı'
   t_toplam:'Haftada 150 / 180 saat',         // toplam saat/hafta
-  b_ekip:'%40', b_sanat:'', b_ses:'', b_qa:'', b_lok:'', b_pazar:'',   // bütçe dağılımı, örn. '%40'
+  b_ekip:'%40', b_sanat:'%10', b_ses:'%10', b_qa:'%5', b_lok:'%5', b_pazar:'%30',   // bütçe dağılımı, örn. '%40'
   iletisim:'solarkstudio@gmail.com',
   steam:'https://store.steampowered.com/app/5408940/Crew_Out/',            // Steam sayfası bağlantısı, örn. 'https://store.steampowered.com/app/…'
   build:''             // oynanabilir build bağlantısı
