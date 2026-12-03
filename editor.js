@@ -186,7 +186,7 @@ body.ps-edit #psEditBar{display:flex}
         if(e.key==='Enter'){e.preventDefault();if(e.shiftKey&&!e.target.hasAttribute('data-fill'))document.execCommand('insertLineBreak');else e.target.blur();}
         else if(e.key==='Escape')e.target.blur();}
       return;}
-    if((e.key==='e'||e.key==='E')&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();e.stopImmediatePropagation();toggle();return;}
+    if((e.key==='e'||e.key==='E')&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!document.body.classList.contains('lang-en')){e.preventDefault();e.stopImmediatePropagation();toggle();return;}
     if(editing&&e.key==='Escape'){e.stopImmediatePropagation();toggle();}
   },true);
   const ui=t=>t&&t.closest&&t.closest('#psEditBar,#psNote,#psSaved,#psVersions,.ps-edit-btn');
